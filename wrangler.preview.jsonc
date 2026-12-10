@@ -9,7 +9,13 @@
     "binding": "ASSETS",
     "html_handling": "none",
     "not_found_handling": "single-page-application",
-    "run_worker_first": ["/"]
+    "run_worker_first": ["/", "/bin.svg", "/dig"]
+  },
+  "durable_objects": {
+    "bindings": [{ "name": "BIN", "class_name": "Bin" }]
+  },
+  "exports": {
+    "Bin": { "type": "durable-object", "storage": "sqlite" }
   },
   "observability": {
     "enabled": true,

@@ -2,7 +2,11 @@
 
 ## Site boundary
 
-`scwlkr.com` is scwlkr's public personal site and the root `README.md` is his GitHub profile introduction. The site is one screen. It has no account, content system, analytics dependency, contact form, database, or public API.
+`scwlkr.com` is scwlkr's public personal site and the root `README.md` is his GitHub profile introduction. The site is one screen. It has no account, content system, analytics dependency, contact form, or database.
+
+## The profile trash can
+
+The GitHub profile README is not self-promotion: it is a trash can with the raccoon peeking out, plus links to `scwlkr.com` and `wlkr.si`. Clicking it (`/dig`) makes the raccoon pull out one random piece of junk and returns the visitor to the profile; the picture (`/bin.svg`, drawn in `src/bin.ts`) shows the latest find and the running count, shared by everyone. The count and latest find live in one Durable Object (`Bin` in `src/worker.ts`); nothing about visitors is stored. The junk list is fixed in code, so visitors can never put their own words on the profile. The raccoon paths in `src/raccoon.ts` are copied from `public/favicon.svg`.
 
 ## Audience and job
 
