@@ -1,3 +1,3 @@
-<img src="assets/caught-in-4k.gif" alt="Caught in 4K" width="220" height="220">
+<a href="https://scwlkr.com/dig"><img src="https://scwlkr.com/bin.svg" alt="A raccoon in a trash can. Click to dig." width="600"></a>
 
-[scwlkr.com](https://scwlkr.com) · [wlkrlabs.com](https://wlkrlabs.com)
+[dig](https://scwlkr.com/dig) · [scwlkr.com](https://scwlkr.com) · [wlkr.si](https://wlkr.si)
