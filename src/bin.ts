@@ -79,7 +79,7 @@ export function renderBin(state: BinState): string {
     ? '<g class="toss"><g class="spin">' + glyph + "</g></g>" +
       '<g class="found">' +
       '<text x="392" y="150" fill="' + DUST + '" font-size="29" font-weight="800">' + escapeXml(junk[1]) + "</text>" +
-      '<text x="393" y="182" fill="#7d7d7d" font-size="15" font-weight="600">#' + state.count.toLocaleString("en-US") + "</text>" +
+      '<text x="393" y="186" fill="#9a9a9a" font-size="18" font-weight="600"><tspan fill="' + DUST + '" font-weight="800">' + state.count.toLocaleString("en-US") + "</tspan> dug up so far</text>" +
       "</g>"
     : "";
   const label = junk ? "The raccoon dug up " + junk[1] + ". Find number " + state.count + "." : "A raccoon in a trash can.";
